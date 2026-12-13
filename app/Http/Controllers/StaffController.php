@@ -71,7 +71,7 @@ class StaffController extends Controller
         // Diarahkan langsung ke index agar data terlihat di tabel
         return redirect()->route('staff.index')
             ->with('success', 'Pegawai ' . $data['nama'] . ' berhasil ditambahkan.');
-    }
+    } 
 
     public function edit(Staff $staff)
     {
