@@ -8,6 +8,7 @@ use Illuminate\Support\Facades\Route;
 
 // ---------- Publik (tanpa token) ----------
 Route::post('/login', [AuthController::class, 'login']);
+// endpoint publik untuk deploy
 Route::get('/menu', [MenuController::class, 'index']);
 Route::get('/menu/{menu}', [MenuController::class, 'show']);
 
